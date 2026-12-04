@@ -39,8 +39,8 @@ show tables;
 BEGIN;
 CREATE VIEW v_user_details AS
 select 
-  t.team_name, u.user_fname,u.user_lname 
-from teams t inner join users u on t.team_id=u.team_id;
+  t.name_office, u.name
+from office t inner join user u on t.id=u.id_office;
 COMMIT;
 ```
 

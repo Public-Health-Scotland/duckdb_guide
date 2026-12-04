@@ -1,6 +1,6 @@
 # DuckDB guide
 
-DuckDB is an in-process SQL OLAP database management system. It is simple, feature-rich, fast, and open source. The recommended version is 1.4.4 (February 2026). If you only want to code in R, check the `R_samples` folder.
+DuckDB is an in-process SQL OLAP database management system. It is simple, feature-rich, fast, and open source. The recommended version is 2.0.1 (December 2026). If you only want to code in R, check the `R_samples` folder.
 
 ## DuckDB ecosystem
 1. DuckDB programming language packages: These packages allow users to easily integrate DuckDB into R and Python projects.
@@ -21,6 +21,7 @@ Note: The DuckDB packages for R and Python can be installed directly from CRAN a
 | UI (OS tool)     | [View UI README](./ui/README.md)                   |
 | Common queries   | [View common queries README](./common_queries/)    |
 | DuckDB views     | [View views README](./view/README.md)              |
+| DuckDB data types| [View data types README](./datatype/README.md)     |
 
 ## Resources
 

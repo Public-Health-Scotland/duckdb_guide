@@ -2,7 +2,7 @@
 
 -   You will have a powerful tool in your CMD/PowerShell. No need to run R or Python.
 -   We will use `winget`, which is an official Microsoft tool (Windows Package Manager). It is **safe** because it pulls packages from the Microsoft Community Package Manifest Repository. This Microsoft resource has a review process to ensure packages are safe and legitimate.
--   Open a cmd or PowerShell window and run the following command: `winget install DuckDB.cli --version 1.4.4`
+-   Open a cmd or PowerShell window and run the following command: `winget install DuckDB.cli --version 2.0.1`
 -   If you already have another DuckDB version installed, you should uninstall it using this command: `winget uninstall DuckDB.cli`. You may need to reinstall the extensions after upgrading.
 -   There is a file, `.duckdbrc`, in this repository. You need to copy it to your user folder (`C:\Users\your_user_name`). This file contains the proxy configuration for DuckDB. If you do not copy this file, you will not be able to install extensions or use the user interface.
 ![.duckdbrc file in Windows 11 File Explorer](./img/image.png)
